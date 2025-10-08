@@ -21,14 +21,14 @@ class MyApp extends StatelessWidget {
                 Container(
                   padding: const EdgeInsets.only(bottom: 8),
                   child: const Text(
-                    'Wisata Gunung di Batu',
+                    'Ranu Regulo',
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
                     ),
                   ),
                 ),
                 Text(
-                  'Batu, Malang, Indonesia',
+                  'Ranupane Satu, Ranupani, Kecamatan Senduro, Kabupaten Lumajang, Jawa Timur',
                   style: TextStyle(
                     color: Colors.grey[500],
                   ),
@@ -58,6 +58,24 @@ class MyApp extends StatelessWidget {
       ],
     );
 
+    //Praktikum 3: Implementasi text section
+    //Langkah 1: Buat widget textSection
+    Widget textSection = Container(
+      padding: const EdgeInsets.all(32),
+      child: const Text(
+        'Ranu Regulo adalah sebuah danau alami yang terletak di Desa Ranu Pani, '
+        'Kecamatan Senduro, Kabupaten Lumajang, Jawa Timur. Danau ini berada di '
+        'kawasan Taman Nasional Bromo Tengger Semeru (TNBTS) dan berjarak sekitar '
+        '40 kilometer dari Kota Lumajang. Dengan airnya yang jernih, udara yang '
+        'sejuk, serta pemandangan hutan hijau di sekelilingnya, Ranu Regulo menjadi '
+        'tempat favorit untuk berkemah, bersantai, dan menikmati keindahan alam '
+        'pegunungan. Suasananya yang tenang menjadikannya lokasi ideal untuk '
+        'melepaskan penat dan menikmati kesejukan khas kaki Gunung Semeru.\n\n'
+        'Aprilia Putri Anggraeni - 2341760043',
+        softWrap: true,
+      ),
+    );
+
     return MaterialApp(
       title: 'Flutter layout: Aprilia Putri Anggraeni - 2341760043',
       home: Scaffold(
@@ -68,6 +86,7 @@ class MyApp extends StatelessWidget {
           children: [
             titleSection,
             buttonSection, //Langkah 3: Tambah button section ke body
+             textSection, //Pratikum 3//Langkah 2: Tambahkan variabel text section ke body
           ],
         ),
       ),
