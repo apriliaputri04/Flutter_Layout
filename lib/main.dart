@@ -82,8 +82,15 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(
           title: const Text('Flutter layout demo'),
         ),
-        body: Column(
+        body: ListView(  //Praktikum 4: Implementasi image section//Langkah 3: Terakhir, ubah menjadi ListView
+        //Praktikum 4: Implementasi image section //Langkah 2: Tambahkan gambar ke body
           children: [
+            Image.asset(
+              'images/ranuregulo.jpg',
+              width: 600,
+              height: 240,
+              fit: BoxFit.cover,
+            ),
             titleSection,
             buttonSection, //Langkah 3: Tambah button section ke body
              textSection, //Pratikum 3//Langkah 2: Tambahkan variabel text section ke body
